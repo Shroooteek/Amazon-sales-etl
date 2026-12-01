@@ -1,0 +1,19 @@
+# Virtual environment and Python cache
+.venv/
+__pycache__/
+
+# Data and generated files
+data/
+output/
+*.db
+
+# Power BI report (contains data)
+*.pbix
+
+# Screen recordings
+Screen Recording*
+
+# Secrets
+.env
+*.mp4
+test.py
