@@ -7,7 +7,7 @@ This project cleans Amazon India sales data with Python, stores it in SQLite and
 ![Dashboard](images/dashboard.png)
 
 ## Dataset
-- [Amazon Sale Report](https://github.com/pankaj2002pk/Amazon-Sales-Analytics-Dashboard) (public practice data)
+- Amazon Sale Report (public practice data)
 - 128,975 raw rows, 31 March to 29 June 2022
 - The data is not included in this repository
 
